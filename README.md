@@ -1,2 +1,2 @@
-# Muzey-S-rgi-Terminal
+# Muzey-Sergi-Terminal
 Nadir müəllimin təlimindən
