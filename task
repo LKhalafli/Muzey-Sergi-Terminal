@@ -1,0 +1,11 @@
+# GitHub nədir?
+
+GitHub, Git versiya idarəetmə sistemindən istifadə edən layihələri internetdə saxlamaq və başqaları ilə paylaşmaq üçün platformadır. O, dəyişiklikləri izləməyə və komanda ilə birgə işləməyə kömək edir.
+
+Əsas anlayışlar:
+
+- **Repository (repo):** Layihə fayllarının və dəyişiklik tarixçəsinin saxlandığı yer.
+- **Commit:** Dəyişikliklərin qeyd olunduğu yadda saxlanmış versiya.
+- **Branch:** Əsas layihəyə toxunmadan ayrıca dəyişikliklər üzərində işləmək üçün qol.
+- **Pull request:** Dəyişiklikləri nəzərdən keçirmək və başqa branch-ə birləşdirmək təklifi.
+- **Issue:** Tapşırıqları, sualları və problemləri qeyd edib izləmək üçün bölmə.
