@@ -9,7 +9,7 @@
 Nar (*Punica granatum*) həm dadına, həm gözəlliyinə, həm də saxlayıcı və qidalandırıcı xüsusiyyətlərinə görə min illərdir qiymətləndirilən meyvədir. Tünd qırmızı gilələri ilə seçilən nar Azərbaycanın bağlarında və orta iqlim qurşağının bir çox ölkəsində yetişir.
 
 ## 🌍 Mənşəyi və Azərbaycana yayılması
-
+göyçay) 
 Narın vətəni haqqında alimlər dəqiq bir yerdən danışmır, lakin meyvə əsasən Cənubi Qafqaz, İran yaylası və Ərəbistan yarımadası ilə Orta Asiyanın sərhəd bölgələrində əmələ gəlmişdir. Sonralar aralıq dənizi ölkələri, Hindistan, Çin, Amerika və digər regionlara yayılıb.
 
 Azərbaycan üçün nar qədim və ənənəvi meyvələrdən biridir. Goyçay Azərbaycanda narçılığın ən məşhur mərkəzlərindən sayılır və hər il **Goyçay Nar Festivalı** keçirilir. Zivər, Şirvanşah və digər yerli sortlar regionların iqliminə uyğun müxtəlif aromatik və dad xüsusiyyətlərinə malikdir.
