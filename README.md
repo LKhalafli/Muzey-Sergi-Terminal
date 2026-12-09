@@ -2,7 +2,7 @@
 
 > Nadir müəllimin təlimindən
 
----
+---salam
 
 # 🔴 Nar — sağlamlığın təbii xəzinəsi
 
